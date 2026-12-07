@@ -1367,23 +1367,25 @@ This paper proposes a criterion-based framework for second-order control: an ite
 
 > Full record in the supplementary material.
 
-**System and data.** The paper's whiteboard–adjudication loop (a real human–AI coupled system), rounds 1–59, substantive attack count at the paper layer (rounds 1–16 see §4.5, rounds 17–20 on record (88 attacks) but outside the §4.5 counting sequence, rounds 21–59 see the revision archive). The error metric and trigger channel are **implanted** (a retrospective setting).
+**System and data.** The paper's whiteboard–adjudication loop (a real human–AI coupled system), rounds 1–59, substantive attack count at the paper layer (rounds 1–16 see §4.5, rounds 17–20 on record (88 attacks) but outside the §4.5 counting sequence. **Register note**: rounds 1–20 are whiteboard-generated counts; rounds 21–59 are post-adjudication substantive counts. The two registers are not interconvertible — rounds 1–20 carry no substantive/formal classification, rounds 21–59 see the revision archive). The error metric and trigger channel are **implanted** (a retrospective setting).
 
 **Parameters.** `τ = 7` (median), `N = 3`, `L = W = 5`, `P = 25`, `R_NA = 50`, `K = 3`. All six pre-checks pass.
 
 **Decision.**
 
-- **Step 1** — has entered the second-order layer (4 triggers: rounds 3 / 9 / 15 / 23).
+- **Step 1** — has entered the second-order layer (5 triggers: rounds 3 / 9 / 15 / 21 / 27).
 - **Step 2** — all five elements hold → fully live.
-- **Step 3** — 4 unobserved rounds < `R_NA` (window 4 voided).
-- **Step 4** — windows 6–10: 5 consecutive no-trigger windows → **outputs "engineering convergence"**, reached at round 50.
+- **Step 3** — no unobserved rounds: rounds 17–20 are on record, so window 4 is valid; unobserved duration 0 < `R_NA`, blind-spot rate 0.
+- **Step 4** — windows 7–11: 5 consecutive no-trigger windows → **outputs "engineering convergence"**, reached at round 55.
 - **Step 5** — no withdrawal.
 
-**Self-consistency.** All triggers fall in rounds 1–23 (the high-perturbation period); from round 26 onward perturbation is low (substantive attack count ≤ 10). **The convergence output coincides with the real perturbation phase transition.** After convergence the system keeps revising — consistent with trigger-layer silence semantics (§3.6 limitation 1).
+**Self-consistency.** All triggers fall in rounds 1–27 (the high-perturbation period); from round 31 onward perturbation is low (substantive attack count ≤ 10). **The convergence output coincides with the real perturbation phase transition.** After convergence the system keeps revising — consistent with trigger-layer silence semantics (§3.6 limitation 1).
 
 **Retrospective limitation.** Parameters were chosen **after the fact**; this is not an ex-ante prediction, so the discriminating-power evidence is **weaker than an ex-ante prediction**. What this instance shows is that the criterion can execute completely on real system data and output an in-domain verdict. **Confirmation of discriminating power still rests on the independent verification protocol of agenda 2.**
 
 ---
+
+> **v1.79 同步声明**：本附录已随中文版 v1.79 更新（触发集 4→5 次、窗 4 不再作废、收敛时点轮 50→55）。回译表的中文栏同步为 v1.79 的表述，不是 v1.78 原文。
 
 ---
 

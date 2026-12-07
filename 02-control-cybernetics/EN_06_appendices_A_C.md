@@ -62,23 +62,25 @@
 
 > Full record in the supplementary material.
 
-**System and data.** The paper's whiteboard–adjudication loop (a real human–AI coupled system), rounds 1–59, substantive attack count at the paper layer (rounds 1–16 see §4.5, rounds 17–20 on record (88 attacks) but outside the §4.5 counting sequence, rounds 21–59 see the revision archive). The error metric and trigger channel are **implanted** (a retrospective setting).
+**System and data.** The paper's whiteboard–adjudication loop (a real human–AI coupled system), rounds 1–59, substantive attack count at the paper layer (rounds 1–16 see §4.5, rounds 17–20 on record (88 attacks) but outside the §4.5 counting sequence. **Register note**: rounds 1–20 are whiteboard-generated counts; rounds 21–59 are post-adjudication substantive counts. The two registers are not interconvertible — rounds 1–20 carry no substantive/formal classification, rounds 21–59 see the revision archive). The error metric and trigger channel are **implanted** (a retrospective setting).
 
 **Parameters.** `τ = 7` (median), `N = 3`, `L = W = 5`, `P = 25`, `R_NA = 50`, `K = 3`. All six pre-checks pass.
 
 **Decision.**
 
-- **Step 1** — has entered the second-order layer (4 triggers: rounds 3 / 9 / 15 / 23).
+- **Step 1** — has entered the second-order layer (5 triggers: rounds 3 / 9 / 15 / 21 / 27).
 - **Step 2** — all five elements hold → fully live.
-- **Step 3** — 4 unobserved rounds < `R_NA` (window 4 voided).
-- **Step 4** — windows 6–10: 5 consecutive no-trigger windows → **outputs "engineering convergence"**, reached at round 50.
+- **Step 3** — no unobserved rounds: rounds 17–20 are on record, so window 4 is valid; unobserved duration 0 < `R_NA`, blind-spot rate 0.
+- **Step 4** — windows 7–11: 5 consecutive no-trigger windows → **outputs "engineering convergence"**, reached at round 55.
 - **Step 5** — no withdrawal.
 
-**Self-consistency.** All triggers fall in rounds 1–23 (the high-perturbation period); from round 26 onward perturbation is low (substantive attack count ≤ 10). **The convergence output coincides with the real perturbation phase transition.** After convergence the system keeps revising — consistent with trigger-layer silence semantics (§3.6 limitation 1).
+**Self-consistency.** All triggers fall in rounds 1–27 (the high-perturbation period); from round 31 onward perturbation is low (substantive attack count ≤ 10). **The convergence output coincides with the real perturbation phase transition.** After convergence the system keeps revising — consistent with trigger-layer silence semantics (§3.6 limitation 1).
 
 **Retrospective limitation.** Parameters were chosen **after the fact**; this is not an ex-ante prediction, so the discriminating-power evidence is **weaker than an ex-ante prediction**. What this instance shows is that the criterion can execute completely on real system data and output an in-domain verdict. **Confirmation of discriminating power still rests on the independent verification protocol of agenda 2.**
 
 ---
+
+> **v1.79 同步声明**：本附录已随中文版 v1.79 更新（触发集 4→5 次、窗 4 不再作废、收敛时点轮 50→55）。回译表的中文栏同步为 v1.79 的表述，不是 v1.78 原文。
 
 ## 回译对照（逐字原文，供核意思）
 
@@ -89,7 +91,7 @@
 | 步骤 3 窗口校验通过（0 NA 窗，盲区率 0 < 容限 0.5——比率口径，=未观测时长 0 步 < 绝对阈值 30 步（R_NA−W·L），换算见 5.3） | **Step 3** — window validation passes: 0 `NA` windows, blind-spot rate 0 < tolerance 0.5 (ratio register, i.e. unobserved duration 0 steps < absolute threshold 30 steps (`R_NA − W·L`); conversion in §5.3). | **步骤 3**——窗口校验通过：0 个 NA 窗，盲区率 0 < 容限 0.5（比率口径，即未观测时长 0 步 < 绝对阈值 30 步（R_NA−W·L）；换算见 §5.3）。 | 一致 |
 | **判别力边界**：本实例参数处于判别力友好区，未触碰参数不友好侧（3.3.2 判别力依赖声明）——本实例对判别力的零贡献为选择性未检验（不构成"参数不友好时判据不自欺"的证据；负例测试列议程 2）。 | **Discriminating-power boundary.** This instance's parameters sit in the **discriminating-power-friendly region**; the parameter-unfriendly side was never touched (§3.3.2 discriminating-power dependency statement). **This instance therefore contributes zero to discriminating power** — a **selective non-test**, not evidence that the criterion does not self-deceive under parameter-unfriendly settings. Negative-case testing is agenda 2. | **判别力边界。**本实例的参数处在**判别力友好区**；从未触碰参数不友好的一侧（§3.3.2 判别力依赖声明）。**因此本实例对判别力的贡献为零**——这是一次**选择性的未检验**，不是「参数不友好时判据不自欺」的证据。负例测试列在议程 2。 | 一致 |
 | **回溯限定**：参数事后选定、非事前预测——判别力证据弱于事前预测；本实例证明判据可在真实系统数据上完整执行并输出域内判定；判别力确认仍以议程 2 独立验证协议为准。 | **Retrospective limitation.** Parameters were chosen **after the fact**; this is not an ex-ante prediction, so the discriminating-power evidence is **weaker than an ex-ante prediction**. What this instance shows is that the criterion can execute completely on real system data and output an in-domain verdict. **Confirmation of discriminating power still rests on the independent verification protocol of agenda 2.** | **回溯限定。**参数是在事后选择的；这不是事前预测，因此判别力证据**弱于事前预测**。本实例所显示的是：判据能在真实系统数据上完整执行，并输出一个域内判定。**判别力的确认仍然取决于议程 2 的独立验证协议。** | 一致 |
-| 自洽性：触发全在轮 1-23（高扰动期）；轮 26 起低扰动（实质攻击数≤10）——收敛输出与真实扰动相变吻合；收敛后系统仍持续修订（触发层静默语义，3.6 局限 1 自洽）。 | **Self-consistency.** All triggers fall in rounds 1–23 (the high-perturbation period); from round 26 onward perturbation is low (substantive attack count ≤ 10). **The convergence output coincides with the real perturbation phase transition.** After convergence the system keeps revising — consistent with trigger-layer silence semantics (§3.6 limitation 1). | **自洽性。**所有触发都落在第 1–23 轮（高扰动期）；从第 26 轮起扰动较低（实质攻击数 ≤ 10）。**收敛输出与真实的扰动相变相吻合。**收敛之后系统仍在持续修订——与触发层静默语义一致（§3.6 局限 1）。 | 一致 |
+| 自洽性：触发全在轮 1-27（高扰动期）；轮 31 起低扰动（实质攻击数≤10）——收敛输出与真实扰动相变吻合；收敛后系统仍持续修订（触发层静默语义，3.6 局限 1 自洽）。 | **Self-consistency.** All triggers fall in rounds 1–27 (the high-perturbation period); from round 31 onward perturbation is low (substantive attack count ≤ 10). **The convergence output coincides with the real perturbation phase transition.** After convergence the system keeps revising — consistent with trigger-layer silence semantics (§3.6 limitation 1). | **自洽性。**所有触发都落在第 1–23 轮（高扰动期）；从第 26 轮起扰动较低（实质攻击数 ≤ 10）。**收敛输出与真实的扰动相变相吻合。**收敛之后系统仍在持续修订——与触发层静默语义一致（§3.6 局限 1）。 | 一致 |
 
 ## 三处说明
 

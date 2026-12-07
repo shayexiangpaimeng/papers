@@ -19,7 +19,7 @@
 
 ---
 
-**Motivation.** Cybernetics studies how to control a target system. Second-order cybernetics (cybernetics of cybernetics; von Foerster, 1970s) asks a different question: how is the controller itself controlled? Within the search range of this paper, at the title/abstract level, we found no work of the same type on the trigger-gated reading — no iteration operator, no observable convergence criterion, no outcome classification. For what that limit means, see §2.5.
+**Motivation.** Cybernetics studies how to control a target system. Second-order cybernetics (cybernetics of cybernetics; von Foerster, 1970s) asks a different question: how is the controller itself controlled? Within the search range of this paper, at the title/abstract level, we found no work of the same type on the trigger-gated reading — no iteration operator, no observable convergence criterion, no outcome labeling. For what that limit means, see §2.5.
 
 **What you can actually use.** The main output of this paper is a deployment checklist and an enumeration of failure modes for one criterion: the decision procedure, the liveness preconditions, and blind spots B1–B9. It is **not** a validated general-purpose criterion.
 
@@ -867,7 +867,7 @@ The classification has two levels: **idealised configuration labels** (theoretic
 
    If out-of-range occurs, the premise of the Φ argument fails. That failure is an **assumption-dependency item** (`F` codomain = `E` is the premise for the self-map closure of Φ). It is **not the same class** as the gating-related obstruction, and is listed separately in boundary statement (d).
 
-**Completeness and applicability statement.** The outcome classification is an idealised configuration labeling, **not a complete partition of phase space**. Many non-convergent intermediate states exist in reality; the criterion's output on intermediate states is "not converged (monitoring)", with no further subdivision.
+**Completeness and applicability statement.** The outcome labeling is an idealised configuration label, **not a complete partition of phase space**. Many non-convergent intermediate states exist in reality; the criterion's output on intermediate states is "not converged (monitoring)", with no further subdivision.
 
 **Scale statement.** Engineering convergence is a **within-window observation statement** — quiet inside W windows. Discrimination of longer-scale signals (e.g. the long period of a limit cycle) does not exist until research agenda 4 is implemented. At the current scale, **when the engineering-convergence output conflicts with an outcome label, the criterion output governs**.
 
@@ -1117,7 +1117,7 @@ The voluntary correction protocol (hereafter "the protocol") is a self-improving
 
 Further: this paper's revision process (the whiteboard–adjudication loop) and the case system are a **same-shape structural** reproduction — that same-shapedness is a phenomenological observation only, **unargued**; and the adjudication behaviour is **differently shaped** (this paper's loop: 0 rejections; the protocol in live operation: 4 rejections) — whether the two constitute the same mechanism is left for examination. Accordingly, in §4.5 this paper reports **this paper's own revision sequence** as a qualitative comparison for the second instance.
 
-**The limitations of this paper's verification loop need a separate declaration**: the paper's whiteboard loop has a **single judge**, no adversarial structure, and adopts attacks in full (limited to the round-1-to-20 sequence period; from the mechanism-upgrade period on, adjudications include rejections, see §4.5; it is isomorphic to the critique form in §5.3, is not exempted, and does not constitute a form common to both instances).
+**The limitations of this paper's verification loop need a separate declaration**: the paper's whiteboard loop has a **single adjudicator**, no adversarial structure, and adopts attacks in full (limited to the round-1-to-20 sequence period; from the mechanism-upgrade period on, adjudications include rejections, see §4.5; it is isomorphic to the critique form in §5.3, is not exempted, and does not constitute a form common to both instances).
 
 **Persona same-origin declaration (in force from the mechanism-upgrade period).** Before the upgrade period, the whiteboard and the adjudicator shared the same persona preset (the attack agent and the adjudicator came from the same generative distribution) — "no context" isolated historical information only, not the persona prior. From the upgrade period on, the whiteboard uses an independent persona mode (persona isolation); the full definition of "independent review agent" is **context isolation + persona isolation**. The criterion's independent verification requires **ex-ante prediction records from other systems** (see §6).
 

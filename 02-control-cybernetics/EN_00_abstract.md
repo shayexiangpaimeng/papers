@@ -5,7 +5,7 @@
 
 ---
 
-**Motivation.** Cybernetics studies how to control a target system. Second-order cybernetics (cybernetics of cybernetics; von Foerster, 1970s) asks a different question: how is the controller itself controlled? Within the search range of this paper, at the title/abstract level, we found no work of the same type on the trigger-gated reading — no iteration operator, no observable convergence criterion, no outcome classification. For what that limit means, see §2.5.
+**Motivation.** Cybernetics studies how to control a target system. Second-order cybernetics (cybernetics of cybernetics; von Foerster, 1970s) asks a different question: how is the controller itself controlled? Within the search range of this paper, at the title/abstract level, we found no work of the same type on the trigger-gated reading — no iteration operator, no observable convergence criterion, no outcome labeling. For what that limit means, see §2.5.
 
 **What you can actually use.** The main output of this paper is a deployment checklist and an enumeration of failure modes for one criterion: the decision procedure, the liveness preconditions, and blind spots B1–B9. It is **not** a validated general-purpose criterion.
 

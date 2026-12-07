@@ -101,6 +101,27 @@
 
 ---
 
+## 七、表外高频词（2026-12-07 术语审计补登记）
+
+> 这 11 个词在原文出现 **13–28 次**，但初版术语表漏登记，因此**不受上面的锁定机制覆盖**——它们的英文若有漂移，扫描器抓不到。
+> 2026-12 审计时逐一核过英文稿的实际用法，确认一致，现补登记予以锁定。
+
+| 中文 | English | 原文频次 | 备注 |
+|---|---|---|---|
+| 控制律 | control law | 28 | 定语用 control-law（连字符），如 control-law space |
+| 判别力 | discriminating power | 22 | **不用** discriminative / discrimination power |
+| 观测步 | observation step | 22 | **不用** observational step |
+| 设计者 | designer | 21 | 与 author（论文作者）区分 |
+| 豁免期 | exemption period | 20 | 定语用 exemption-period |
+| 实例化 | instantiate / instantiation | 17 | |
+| 心跳级 | heartbeat grade | 16 | 定语用 heartbeat-grade |
+| 必要条件 | necessary condition | 14 | |
+| 计数起点 | counting start | 14 | **不用** count start |
+| 非收敛 | not converged | 14 | 状态名。形容词"非收敛中间态"用 non-convergent，两者不冲突 |
+| 研究议程 | research agenda | 13 | 单称 agenda + 编号（agenda 2） |
+
+---
+
 ## 附：三条翻译纪律
 
 1. **嵌套先展开再翻。** 中文一句里能塞五层限定，英文照搬会不可读。拆成短句，限定词前置成独立句，但**一条限定都不能少**——这是信息守恒，不是文风问题。

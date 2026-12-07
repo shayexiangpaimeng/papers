@@ -25,7 +25,7 @@ The classification has two levels: **idealised configuration labels** (theoretic
 
    If out-of-range occurs, the premise of the Φ argument fails. That failure is an **assumption-dependency item** (`F` codomain = `E` is the premise for the self-map closure of Φ). It is **not the same class** as the gating-related obstruction, and is listed separately in boundary statement (d).
 
-**Completeness and applicability statement.** The outcome classification is an idealised configuration labeling, **not a complete partition of phase space**. Many non-convergent intermediate states exist in reality; the criterion's output on intermediate states is "not converged (monitoring)", with no further subdivision.
+**Completeness and applicability statement.** The outcome labeling is an idealised configuration label, **not a complete partition of phase space**. Many non-convergent intermediate states exist in reality; the criterion's output on intermediate states is "not converged (monitoring)", with no further subdivision.
 
 **Scale statement.** Engineering convergence is a **within-window observation statement** — quiet inside W windows. Discrimination of longer-scale signals (e.g. the long period of a limit cycle) does not exist until research agenda 4 is implemented. At the current scale, **when the engineering-convergence output conflicts with an outcome label, the criterion output governs**.
 

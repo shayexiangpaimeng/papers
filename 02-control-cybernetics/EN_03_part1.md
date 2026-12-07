@@ -51,6 +51,16 @@ Every symbol used in this paper is defined here in one place. Full definitions a
 
 The NA family (`NA` / `NA_v` / `NA_r`) and the blind-spot-rate warning live on the **observation-configuration side**. The 8-state is an output on the **system side**. The two are never merged, and a paper that merges them has lost the ability to tell "we could not see" from "there was nothing to see".
 
+**Symbols defined later in the text, collected here for reference.**
+
+> [translator's note] Four symbols are used in the body but are missing from the Chinese original's §3.0 table. Three of them **do** have definitions where they first appear; this translation gathers them here so a reader arriving at §3.4 or Appendix B is not stranded. **No definition has been invented.** The fourth (`w`) genuinely has none — see the note at the end.
+
+- `Φ` — the self-map on `Ω`, defined at (3.4-4):
+  `Φ(θ, w) = ( T(θ, w_{(1):m_T}), shift(w, F(θ', w)) )`
+- `Ω` — the state space, `Ω = Θ × E^{m_F}` (with the error history window), §3.4 ②.
+- `α`、`β'`、`β` — Appendix B.2: `α` is the lower bound on the `g` side; `β'` is the **untruncated** upper bound on the `f` side; `β = min{1, β'}`.
+- `w` — **not defined anywhere in the source text.** §3.2 refers to "the index convention for the error window `w`", but `w` appears in no definition before that point. It is evidently the error-history window later written `w ∈ E^{m_F}` in §3.4 — but that is an inference, not something the source states. **Left as-is rather than defined here**, because supplying a definition would be the translator deciding what the author meant.
+
 ---
 
 ## 3.1 Setup, dual register, and scale rule

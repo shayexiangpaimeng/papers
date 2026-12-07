@@ -97,7 +97,7 @@ A full English translation lives in this directory. It follows an **engineering 
 **一项缺失，如实说明**：§2.5.1 的复现性声明承诺「搜索引擎具名与检索环境快照、关键词组合明细随补充材料公开」——**这份材料从未生成过**。投稿时的待办清单里有它，投稿和发布时都没有补上。详见 [`SOURCE_ISSUES.md`](./SOURCE_ISSUES.md) A2。
 
 
-> **注意**：Zenodo 发布件只挂了 md / docx 与三份实例，**没有 PDF 主件**。本仓库补上了 PDF，文件集以本仓库为准。
+> **注意**：Zenodo v1.78 挂了 7 个文件——论文 md + docx、三份实例、两份文献核对记录，**唯独没有 PDF 主件**。本仓库补上了 PDF，并新增 v1.79 修订版。
 
 ## 引用
 

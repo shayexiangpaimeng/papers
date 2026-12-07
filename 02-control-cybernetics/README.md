@@ -36,6 +36,19 @@
 
 这篇的自我定位很硬：**主要输出是一个判据的部署检查清单与失效模式枚举，而非已验证的通用判据。**
 
+## English edition (2026-12)
+
+A full English translation lives in this directory. It follows an **engineering register**: written for people who will deploy the criterion, not for reviewers who will score it — sentences split, nested qualifiers unfolded, symbols untouched.
+
+| File | Description |
+|---|---|
+| [`EN_full.md`](./EN_full.md) | **Read this one.** Complete English manuscript, ~19,900 words |
+| `EN_*.md` | Section-by-section working files, each with a **verbatim back-translation check**. This is the audit trail — if you want to know whether the translation held, look here |
+| [`TRANSLATION_GLOSSARY.md`](./TRANSLATION_GLOSSARY.md) | The locked terminology table (40 entries), including four qualifiers that may only be strengthened, never softened |
+| [`SOURCE_ISSUES.md`](./SOURCE_ISSUES.md) | Problems found **in the Chinese source** during translation — an internal contradiction, four undefined symbols, and three disputed readings. Listed so the author can fix them; the translation did not paper over any of them |
+
+**What the translation did not do:** add any claim the Chinese text does not make. Where an addition was necessary (a transition sentence, a consequence spelled out for engineering readers), it is marked in the corresponding section file and is individually deletable.
+
 ## 文件
 
 | 文件 | 说明 |

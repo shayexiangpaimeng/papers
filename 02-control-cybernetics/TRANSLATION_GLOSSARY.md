@@ -58,7 +58,7 @@
 | 外生修订 | exogenous revision | 类 c，**不构成进入二阶层的证据** |
 | 三事件类 | three event classes (a/b/c) | |
 | 冷却 | cooldown | |
-| 阻滞 / 阻断触发 | trigger suppression | 越界值阻断那次触发 |
+| 阻断触发 | trigger suppression | 越界值阻断那次触发。**原文「阻滞」0 次，全篇 22 次均为「阻断」**——初版术语表在这里写错了，已改 |
 
 ## 四、活跃性与观测
 

@@ -1,0 +1,22 @@
+id,date_time,mechanism,event_type,trigger_source,attribution,version,purpose,note
+1,2026-08-14,sprite_emotion_system,created,human,not_applicable,-,visual expression classification,output tagging removed; automatic classification
+2,2026-08-21,mode_protocol,created,human,not_applicable,-,explicit mode authorization,explicit authorization + stop-word priority
+3,2026-08-21,external_calibration_protocol,created,ai_initiated_human_adopted,not_applicable,-,protect decisions from narrative contamination,trigger right held by agent; voluntary; AI-initiated (agent detected contamination risk)
+4,2026-08-22,external_calibration_protocol,revised,human,design_iteration,-,protect decisions from narrative contamination,default-on; reliability must not depend on volition
+5,2026-08-22,naming_discipline,created,human,not_applicable,-,external naming fixed,external name fixed; "consciousness-style" wording banned
+6,2026-08-23 08:59,crash_scan_obligation,created,human,not_applicable,v1.0,scan the system's own breakability,self-applicability clause included
+7,2026-08-23 09:00,crash_scan_obligation,revised,mixed,mixed_event,v1.1,scan the system's own breakability,version-field fix = self-revision (defect detected by own scan, per archive text); layered scanning = design iteration (human feedback, same minute)
+8,2026-08-23 09:02,crash_scan_obligation,revised,human,design_iteration,v1.2,scan the system's own breakability,event-triggered only (human feedback); routine layer removed
+9,2026-08-24,behavioral_pruning,created,human,not_applicable,v1.0,remove proactive life advice category,entire advice category deleted; default action = none
+10,2026-08-24,output_density,decided,human,not_applicable,-,output density policy,earlier decision revoked
+11,2026-08-24,recording_timing,decided,human,not_applicable,-,recording timing policy,earlier decision revoked
+12,2026-08-24,dialogue_modes_migration,migrated,human,not_applicable,-,index maintenance,moved into authoritative card
+13,2026-08-24,crash_scan_migration,migrated,human,not_applicable,-,index maintenance,index entry only; authority = card
+14,2026-08-24,handover_audit,created,human,not_applicable,-,one trigger four checks,handover/publishing audit
+15,2026-08-25,evidence_licensing,created,human,not_applicable,-,fact-claim exit discipline,E0-E3 grading; E3 banned; E2 hedged
+16,2026-08-25,bias_four_questions,created,human,not_applicable,-,self-assessment bias check,four-question self-check
+17,2026-08-25,cool_down_verification,created,human,not_applicable,-,major conclusions re-verified after one round,based only on process traces
+18,2026-08-25,human_flavor_boundary,created,human,not_applicable,-,protocol layer must not govern emotional layer,highest-priority clause
+19,2026-08-25,behavioral_pruning,revised,human,design_iteration,v1.1,remove proactive life advice category,invalidation condition added (personal data channel)
+20,2026-08-25,calibration_trigger_mechanization,revised,human,design_iteration,-,protect decisions from narrative contamination,syntactic trigger markers; closes default-exemption path
+21,2026-08-26,criterion_o,created,human,not_applicable,-,operationalization of observable markers,observer-inserted entry (measurement tool); not an emergent governance mechanism; retrospective; prospective registry active

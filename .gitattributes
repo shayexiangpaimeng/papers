@@ -1,0 +1,8 @@
+# Normalize text to LF for a cross-platform public repo
+* text=auto eol=lf
+
+# Binaries — never touch line endings
+*.pdf binary
+*.zip binary
+*.png binary
+*.jpg binary

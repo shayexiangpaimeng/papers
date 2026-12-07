@@ -62,7 +62,7 @@
 
 > Full record in the supplementary material.
 
-**System and data.** The paper's whiteboard–adjudication loop (a real human–AI coupled system), rounds 1–59, substantive attack count at the paper layer (rounds 1–16 see §4.5, rounds 17–20 `NA`, rounds 21–59 see the revision archive). The error metric and trigger channel are **implanted** (a retrospective setting).
+**System and data.** The paper's whiteboard–adjudication loop (a real human–AI coupled system), rounds 1–59, substantive attack count at the paper layer (rounds 1–16 see §4.5, rounds 17–20 on record (88 attacks) but outside the §4.5 counting sequence, rounds 21–59 see the revision archive). The error metric and trigger channel are **implanted** (a retrospective setting).
 
 **Parameters.** `τ = 7` (median), `N = 3`, `L = W = 5`, `P = 25`, `R_NA = 50`, `K = 3`. All six pre-checks pass.
 
